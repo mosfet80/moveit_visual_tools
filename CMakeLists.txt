@@ -6,7 +6,7 @@ moveit_package()
 
 # Load  all dependencies required for this package
 find_package(ament_index_cpp REQUIRED)
-find_package(Boost REQUIRED)
+find_package(Boost REQUIRED COMPONENTS filesystem system)
 find_package(Eigen3 REQUIRED)
 find_package(geometric_shapes REQUIRED)
 find_package(geometry_msgs REQUIRED)

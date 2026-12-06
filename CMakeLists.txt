@@ -13,6 +13,7 @@ find_package(geometry_msgs REQUIRED)
 find_package(graph_msgs REQUIRED)
 find_package(moveit_core REQUIRED)
 find_package(moveit_msgs REQUIRED)
+find_package(moveit_ros_planning REQUIRED)
 find_package(moveit_ros_occupancy_map_monitor REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(rclcpp_components REQUIRED)
@@ -30,6 +31,7 @@ set(THIS_PACKAGE_INCLUDE_DEPENDS
   graph_msgs
   moveit_core
   moveit_msgs
+  moveit_ros_planning
   rclcpp
   rviz_visual_tools
   interactive_markers

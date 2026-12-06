@@ -69,7 +69,8 @@ target_link_libraries(${PROJECT_NAME}
     tf2_ros::tf2_ros
     ${trajectory_msgs_TARGETS}
     ${visualization_msgs_TARGETS}
-    ${Boost_LIBRARIES}
+    Boost::filesystem
+    Boost::system
   # Implementation-only: included by src/moveit_visual_tools.cpp and absent from
   # every public header, so it is kept out of the exported interface and out of
   # THIS_PACKAGE_INCLUDE_DEPENDS. This is a SHARED library, so a PRIVATE link is

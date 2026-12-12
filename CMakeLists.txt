@@ -33,9 +33,9 @@ add_library(${PROJECT_NAME} SHARED
 )
 
 target_include_directories(${PROJECT_NAME}
-  PUBLIC 
+  PUBLIC
   $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
-  PUBLIC 
+  PUBLIC
   $<INSTALL_INTERFACE:include>
 )
 
@@ -78,6 +78,7 @@ target_link_libraries(${PROJECT_NAME}_demo
 
 # Exports
 ament_export_targets(export_${PROJECT_NAME} HAS_LIBRARY_TARGET)
+ament_export_dependencies(graph_msgs)
 
 #############
 ## Install ##
